@@ -7,5 +7,12 @@ cask "mcp-curator" do
   desc "Native desktop app to manage MCP configurations for Claude Code"
   homepage "https://github.com/strawberry-code/mcp-curator"
 
-  app "MCP Curator.app"
+  # Bypass Gatekeeper (app non firmata)
+  app "MCP Curator.app", target: "MCP Curator.app"
+
+  postflight do
+    system_command "/usr/bin/xattr",
+                   args: ["-cr", "#{appdir}/MCP Curator.app"],
+                   sudo: false
+  end
 end
