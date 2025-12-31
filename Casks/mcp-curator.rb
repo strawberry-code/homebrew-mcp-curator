@@ -1,6 +1,6 @@
 cask "mcp-curator" do
-  version "0.0.3"
-  sha256 "8a57a805fc53dfafd60b4e86aad41ba504498105d3354271a7a29c392cf82b5a"
+  version "0.0.4"
+  sha256 "cc0288b1a1fcd09bbfe47ef14bc5c4ffd22610f3dbe2d0574b2db84e080c74cc"
 
   url "https://github.com/strawberry-code/mcp-curator/releases/download/v#{version}/MCP-Curator-v#{version}-apple-silicon.dmg"
   name "MCP Curator"
